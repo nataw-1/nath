@@ -1,0 +1,13 @@
+{
+  "routes": [
+    { "path": "/", "title": "NATHAN — Building systems for what comes next" },
+    { "path": "/work/", "title": "Selected works — Nathan" },
+    { "path": "/work/case-study/", "title": "Case study template — Nathan" },
+    { "path": "/ahadu-labs/", "title": "Ahadu Labs — Nathan" },
+    { "path": "/thinking/", "title": "Knowledge Frontier — Nathan" },
+    { "path": "/thinking/article/", "title": "Article template — Nathan" },
+    { "path": "/about/", "title": "About Nathan — Builder and founder" },
+    { "path": "/contact/", "title": "Contact Nathan" },
+    { "path": "/services/", "title": "Services — Nathan" }
+  ]
+}
